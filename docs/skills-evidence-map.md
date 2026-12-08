@@ -1,6 +1,6 @@
 # Skills Evidence Map
 
-I built TalentPulse AI to demonstrate the full AI governance, risk, compliance, and security skill set in one coherent system rather than as disconnected exercises. This map shows where each of the 24 professional skills is evidenced in this repository — the artifact that specifies it and the code module that implements it.
+I built TalentPulse AI to demonstrate the full AI governance, risk, compliance, and security skill set in one coherent system rather than as disconnected pieces. This map shows where each of the 24 professional skills is evidenced in this repository — the artifact that specifies it and the code module that implements it.
 
 ## AI governance
 
